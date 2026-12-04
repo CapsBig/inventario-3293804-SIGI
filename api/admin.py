@@ -21,7 +21,7 @@ class UsuariosEmpleadosAdmin(admin.ModelAdmin):
 
 @admin.register(Productos)
 class ProductosAdmin(admin.ModelAdmin):
-    list_display = ('codigo_sku', 'nombre', 'categoria', 'precio_venta', 'stock_actual')
+    list_display = ('codigo_sku', 'nombre', 'categoria', 'precio_venta')
     search_fields = ('codigo_sku', 'nombre')
 
 

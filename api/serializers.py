@@ -66,7 +66,7 @@ class ProductoSerializer(serializers.ModelSerializer):
         model = Productos
         fields = [
             'id', 'codigo_sku', 'nombre', 'categoria', 'descripcion',
-            'precio_venta', 'stock_actual', 'stock_minimo', 'imagen',
+            'precio_venta', 'imagen',
             'proveedor', 'proveedor_nombre'
         ]
 

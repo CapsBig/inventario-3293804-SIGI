@@ -93,8 +93,6 @@ class Productos(models.Model):
     categoria = models.CharField(max_length=100, default='General')
     descripcion = models.TextField(blank=True, null=True)
     precio_venta = models.DecimalField(max_digits=12, decimal_places=2)
-    stock_actual = models.PositiveIntegerField(default=0)
-    stock_minimo = models.PositiveIntegerField(default=5)
     imagen = models.URLField(blank=True, null=True)
     proveedor = models.ForeignKey(
         Usuarios_terceros,
